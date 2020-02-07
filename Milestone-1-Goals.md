@@ -6,8 +6,9 @@
 * Forest looping/teleportation
 * Flashlight
 * Melee Combat working
+* Shotgun Crosshairs
 * Health System
-* Stamina System
+* Stamina System & UI
 * Item Pickup
 * Greyboxed lookout tower
 * Greyboxed Park Ranger office
