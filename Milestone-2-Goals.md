@@ -1,5 +1,6 @@
 * Game Playable from start to finish (both endings [Violent and Non-Violent])
 * Watch Tower and Ranger Outpost environments completely textured
+* Watch Tower/Outpost Props and Interactive Props completely finished and textured
 * Shotgun Animations Finished (Half Reload and Full Reload) 
 * Wendigo finished and textured
 * Wendigo animated
