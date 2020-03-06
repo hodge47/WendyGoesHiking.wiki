@@ -42,7 +42,7 @@ Falls through the map.
 Hites through all the buttons. 
 Figuring out the controls. Hits the mouse right click. 
 Walking through the crevice with trees. 
-Gets to the Cabin Northbound. 
+Gets to the Cabin North``````````````bound. 
 Goes to the Cabin first. Goes through the front door. 
 Looks at the table. 
 Goes through the door. Goes to the coffee table first. 
@@ -62,7 +62,7 @@ Am I meant to go to these buildings and get items?
 "They player doesn't know they need a shotgun. So they just see it."
 "How do you plan to deal with reading stuff?
 Do I walk up to it, click on it and then click on it?" Henry: Yes walk up to it and then click it. 
-Sees the wendigo and then shoots at it. 
+Sees the Wendigo and then shoots at it. 
 "What happens when you shoot him?" Henry: the first time you shoot it, it will be damaged, and then scream and run away. 
 **David:** the only way to lose health is if the guy hits you? It might be worth not showing it until you get hit. 
 Do you image the game to be this dense with stuff? Henry: Yes, definitely a dense forest environment. 
