@@ -4,10 +4,12 @@
 * Shotgun Animations Finished (Half Reload and Full Reload) 
 * Wendigo finished and textured
 * Wendigo animated
-* Sound Effects all implemented
+* Wendigo/Player Combat Working (Health/Damage)
+* Sound Effects (that are not tied to animations) all implemented
 * UI complete and animated
 * Options Menu (including key mapping) complete
-* Music (mostly) implemented
+* Dynamic music system functioning
 * Voice Over (mostly) recorded and implemented
 * AI Behavior polished
 * Visual Style Transition working
+* Optimization Work Started
