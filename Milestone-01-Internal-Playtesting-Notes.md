@@ -53,7 +53,7 @@ Then heads to the watchtower. Running to the left. Tries going up the steps. Doe
 ## David
 Looks behind the player. The crevice behind him. Notices the wind.
 Walks through the crevices, ones with no trees in it. 
-Clicks through all the numbers. \
+Clicks through all the numbers. 
 **David:** To me this is plenty of noise. I'm confident the game could work with this type of terrain. The space you made, is this the right height of the trees. The monster is meant to be in the tree? He seems pretty big compared to the tree. It seems like the tree would bend. Should you just bigger trees? For me, high priority is navigation.
 **Henry:** There will be signs placed in the world. As well as clear dirt trails placed on the terrain. 
 Continues walking through the forest. 
@@ -69,7 +69,7 @@ Do you image the game to be this dense with stuff? Henry: Yes, definitely a dens
 Do you think the player will be walking slowly? 
 **Henry:** Once the antagonist comes in, then the player can run. 
 If you tell the player there is a long way to go, then they will run. 
-**David:** What do you want the player to do, run or walk? There's sprint, but if I feel like there's something to me. Let's say theres bear traps on the floor, if I walk through without my flashlight and I don't see it and step on the trap. Then I'm going to move throughout the map more carefully. 
+**David:** What do you want the player to do, run or walk? There's sprint, but if I feel like there's something to me. Let's say theres bear traps on the floor, if I walk through without my flashlight and I don't see it and step on the trap. Then I'm going to move throughout the map more carefully. **  
 **James:** **There's definitely an audio opportunity in that. Maybe the Wendigo can hear you when you move more quickly.**  
 **David:** The biggest unanswered question is scale. And that's going to affect so much, what could you do right now is figure out the answer to this question. Decide the gameplay that's going to make the player do what you want. I think it's smart to want to want variety. Maybe it needs to be clear that the bad guy is around. You might need to add more stuff to do. Maybe in this section maybe there's a new mechanic. I wouldn't know what direction to know. All items are useless right now, there's nothing in the environment that I need right now. What am I looking for the environment.
 
