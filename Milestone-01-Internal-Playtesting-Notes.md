@@ -53,7 +53,7 @@ Then heads to the watchtower. Running to the left. Tries going up the steps. Doe
 ## David
 Looks behind the player. The crevice behind him. Notices the wind.
 Walks through the crevices, ones with no trees in it. 
-Clicks through all the numbers. 
+Clicks through all the numbers. \
 **David:** To me this is plenty of noise. I'm confident the game could work with this type of terrain. The space you made, is this the right height of the trees. The monster is meant to be in the tree? He seems pretty big compared to the tree. It seems like the tree would bend. Should you just bigger trees? For me, high priority is navigation.
 **Henry:** There will be signs placed in the world. As well as clear dirt trails placed on the terrain. 
 Continues walking through the forest. 
