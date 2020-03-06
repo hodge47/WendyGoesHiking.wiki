@@ -71,5 +71,11 @@ Playing the game as a team on 06 March 2020.
 1. **James:** There's definitely an audio opportunity in that. Maybe the Wendigo can hear you when you move more quickly.
 1. **David:** The biggest unanswered question is scale. And that's going to affect so much, what could you do right now is figure out the answer to this question. Decide the gameplay that's going to make the player do what you want. I think it's smart to want to want variety. Maybe it needs to be clear that the bad guy is around. You might need to add more stuff to do. Maybe in this section maybe there's a new mechanic. I wouldn't know what direction to know. All items are useless right now, there's nothing in the environment that I need right now. What am I looking for the environment.
 
-
-## Person 06
+What did your team agree was the number one most positive element of the game based on internal team playtesting?
+ - The visual style/aesthetic.
+What did your team agree was the number one most positive element of the game as mentioned by playtesters external to the team? 
+ - The environment
+What did your team agree was the most important thing to fix, change or add based on internal playtesting?
+ - Level Design (Navigation / Knowing Where to go)
+What did your team agree was the most important thing to fix, change or add based on external players' comments?
+ - Level Design (Navigation / Knowing Where to go)
